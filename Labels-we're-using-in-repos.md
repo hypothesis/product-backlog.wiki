@@ -2,9 +2,10 @@
 We've got a lot of work going in different repos. And currently, we use a different set of labels for each repo. In order to streamline and codify the labels used to tag issues, we're going to move towards group labels based on broad themes, and try and keep labels consistent across repositories. 
 
 ## Doing this will ensure that:
-1) The priority label in one repo means the same thing as the priority label in another
-2) Create a consistent, easily translatable way for the team to tag their issues. 
-3) Allow for easier switching between projects, since the vocabulary will be similar between the repos within our Github organization.  
+
+1. The priority label in one repo means the same thing as the priority label in another
+1. Create a consistent, easily translatable way for the team to tag their issues. 
+1. Allow for easier switching between projects, since the vocabulary will be similar between the repos within our Github organization.  
 
 These are the high level themes that I'd like to group labels by, and the respective labels that will be used in each theme. Each theme will have its own color scheme, so that we can easily identify if something is a platform issue, bug, etc. 
 
