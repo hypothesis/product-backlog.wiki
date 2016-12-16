@@ -6,6 +6,7 @@ We've got a lot of work going in different repos. And currently, we use a differ
 1. The priority label in one repo means the same thing as the priority label in another
 1. Create a consistent, easily translatable way for the team to tag their issues. 
 1. Allow for easier switching between projects, since the vocabulary will be similar between the repos within our Github organization.  
+1. Allow for ease of organization and prioritization of the issues in the product backlog. 
 
 These are the high level themes that I'd like to group labels by, and the respective labels that will be used in each theme. Each theme will have its own color scheme, so that we can easily identify if something is a platform issue, bug, etc. 
 
