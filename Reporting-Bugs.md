@@ -43,8 +43,7 @@
 **Bug reports**
 ----
 _Each report will include (will be in the issue template):_
-- Priority Measurement (Assign a label)
-- Severity Measurement (Assign a label)
+- Priority Measurement 
 - Problem User is reporting
 - Steps to reproduce the issue
 - Expected Behavior
